@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ayesha Rizwan 👋
 
-<!--
-**ayesha29-ch/ayesha29-ch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science Student specializing in Machine Learning (Supervised & Unsupervised Learning).
 
-Here are some ideas to get you started:
+- 🎓 **Focus:** Data Analytics, Predictive Modeling & Machine Learning
+- 🛠️ **Tech Stack:** Python, Pandas, NumPy, Scikit-Learn, SQL, Git
+- 🔬 **Currently Working On:** Machine Learning Projects & Model Deployment
+- 📬 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/ayesha-rizwan-3985a03b0) | [Email](mailto:ayeshariz2005@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📊 Skills & Tools
+`Python` `SQL` `Scikit-Learn` `Pandas` `NumPy` `Jupyter` `Git` `GitHub`
